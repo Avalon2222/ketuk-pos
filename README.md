@@ -4,7 +4,7 @@
 
 Aplikasi kasir (POS) untuk kafe dan warung. Pesanan diketuk di tablet, pembayaran tunai, QRIS, atau kartu selesai dalam beberapa detik, pesanan langsung masuk antrean bar dan dapur, stok bahan berkurang sendiri, dan setiap malam laporan harian terkirim ke WhatsApp pemilik tanpa ada yang perlu merekap.
 
-**Live demo: [ketuk-pos.vercel.app](https://ketuk-pos.vercel.app)**
+**Live demo: [ketuk.adfastones.com](https://ketuk.adfastones.com)**
 
 ![Ketuk: layar kasir Kedai Teduh](docs/screenshots/01-kasir.png)
 
@@ -14,7 +14,7 @@ Aplikasi kasir (POS) untuk kafe dan warung. Pesanan diketuk di tablet, pembayara
 
 Ketuk is a point-of-sale app for cafés and small eateries. The cashier taps items on a tablet, takes cash, QRIS or card in seconds, and the order lands in the bar and kitchen queue. Ingredient stock is deducted from each item's recipe, and every night at 22:05 a daily report goes to the owner's WhatsApp, even if nobody remembers to close the register.
 
-It is a concept project by [ADFA STONES](https://adfastones.com). The café, Kedai Teduh in Malang, is fictional and every transaction is simulated. Thirty days of sales are generated in the browser from each date, so the reports always look alive without a server. Switch to English with the `ENG` button, or open [the English view](https://ketuk-pos.vercel.app/?lang=en) directly.
+It is a concept project by [ADFA STONES](https://adfastones.com). The café, Kedai Teduh in Malang, is fictional and every transaction is simulated. Thirty days of sales are generated in the browser from each date, so the reports always look alive without a server. Switch to English with the `ENG` button, or open [the English view](https://ketuk.adfastones.com/?lang=en) directly.
 
 ## Masalah yang dijawab
 
