@@ -192,6 +192,8 @@ h2 {
   align-items: center;
   gap: 0.6rem;
   min-width: 0;
+  color: inherit;
+  text-decoration: none;
 }
 
 .brand strong {

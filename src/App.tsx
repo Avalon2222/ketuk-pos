@@ -103,7 +103,15 @@ export function App() {
         </a>
       </div>
       <header className="top no-print">
-        <div className="brand">
+        <a
+          className="brand"
+          href="#"
+          onClick={(e) => {
+            e.preventDefault();
+            setTab("register");
+            window.scrollTo({ top: 0 });
+          }}
+        >
           <Logo size={30} />
           <div>
             <strong>Ketuk</strong>
@@ -111,7 +119,7 @@ export function App() {
               {t.cafe} · {t.city}
             </span>
           </div>
-        </div>
+        </a>
         <nav className="tabs" aria-label="Ketuk">
           {TABS.map((x) => (
             <a
