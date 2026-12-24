@@ -5,7 +5,7 @@ import type { Lang } from "./i18n-types";
 
 export type { Lang } from "./i18n-types";
 
-export const AGENCY_URL = "https://adfa-stones.vercel.app/?ref=ketuk-pos";
+export const AGENCY_URL = "https://adfastones.com/?ref=ketuk-pos";
 export const REPO_URL = "https://github.com/Avalon2222/ketuk-pos";
 
 export type Tab = "register" | "orders" | "reports" | "stock";
