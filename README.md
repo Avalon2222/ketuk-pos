@@ -118,4 +118,4 @@ Butuh Node.js 22 atau lebih baru.
 
 ## Lisensi
 
-MIT
+Hak cipta dilindungi, bukan open source. Lihat [LICENSE](LICENSE).
